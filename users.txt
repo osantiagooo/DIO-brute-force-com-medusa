@@ -1,0 +1,7 @@
+admin
+user
+guest
+test
+support
+msfadmim
+root
